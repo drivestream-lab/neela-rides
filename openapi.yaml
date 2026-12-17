@@ -1,0 +1,16 @@
+openapi: 3.0.3
+info: {title: rides, version: 1.0.0}
+paths:
+  /rides:
+    get: {responses: {"200": {description: rides, filtered by status}}}
+    post: {responses: {"200": {description: the requested ride}}}
+  /rides/{ride_id}:
+    get: {responses: {"200": {description: the ride}}}
+  /rides/{ride_id}/assign:
+    post: {responses: {"200": {description: assigned}, "409": {description: not_requested}}}
+  /rides/{ride_id}/pickup:
+    post: {responses: {"200": {description: picked up}}}
+  /rides/{ride_id}/complete:
+    post: {responses: {"200": {description: completed}}}
+  /rides/{ride_id}/cancel:
+    post: {responses: {"200": {description: cancelled}, "409": {description: too_late}}}
