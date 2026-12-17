@@ -1,0 +1,669 @@
+{
+  "schema_version": 2,
+  "generated_by": "prayog-skills",
+  "contract": "sdd-delivery/v3",
+  "org": "drivestream-lab",
+  "repo": "neela-rides",
+  "repo_role": "service",
+  "task_gate": "reviewed",
+  "task_gate_needs": [
+    "verified",
+    "approval"
+  ],
+  "independent": true,
+  "gate_self_sign": false,
+  "merge_commits": "count",
+  "merge_exempt_committers": [
+    "web-flow",
+    "noreply@github.com"
+  ],
+  "merge_exempt_requires": "github-signature",
+  "wave_signoff": "none",
+  "wave_label": "wave/accepted",
+  "wave_gate": "wave",
+  "verified_label": "task/verified",
+  "remove_on_push": [
+    "task/verified"
+  ],
+  "hold_label": "hold",
+  "board_marker": "<!-- prayog-board: {key} -->",
+  "agents": [],
+  "autonomy": {
+    "sign": {
+      "*": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "outline": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "prd": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "spec": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "task": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "wave": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "integrate": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "release": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "rollout": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "closure": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "harness": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "spike-record": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "solution": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "contract": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "plan": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      },
+      "ux": {
+        "*": "human",
+        "initiative": "human",
+        "harness": "human",
+        "enhancement": "human",
+        "bug": "human",
+        "incident-fix": "human",
+        "chore": "human",
+        "spike": "human",
+        "rollout": "human",
+        "data-migration": "human",
+        "deprecation": "human"
+      }
+    },
+    "review": {
+      "*": "agent",
+      "initiative": "agent",
+      "harness": "agent",
+      "enhancement": "agent",
+      "bug": "agent",
+      "incident-fix": "agent",
+      "chore": "agent",
+      "spike": "agent",
+      "rollout": "agent",
+      "data-migration": "agent",
+      "deprecation": "agent"
+    },
+    "verify": {
+      "*": "human",
+      "initiative": "human",
+      "harness": "human",
+      "enhancement": "human",
+      "bug": "human",
+      "incident-fix": "human",
+      "chore": "human",
+      "spike": "human",
+      "rollout": "human",
+      "data-migration": "human",
+      "deprecation": "human"
+    },
+    "accept": {
+      "*": "human",
+      "initiative": "human",
+      "harness": "human",
+      "enhancement": "human",
+      "bug": "human",
+      "incident-fix": "human",
+      "chore": "human",
+      "spike": "human",
+      "rollout": "human",
+      "data-migration": "human",
+      "deprecation": "human"
+    },
+    "authorize": {
+      "*": "agent",
+      "pm": "agent",
+      "spec": "agent",
+      "build": "agent",
+      "integrate": "agent",
+      "ops": "agent",
+      "forge": "agent",
+      "solution": "agent",
+      "contract": "agent",
+      "plan": "agent",
+      "ux": "agent"
+    }
+  },
+  "gate_lanes": {
+    "prd": "pm",
+    "spec": "spec",
+    "task": "build",
+    "wave": "integrate",
+    "integrate": "integrate",
+    "solution": "solution",
+    "contract": "contract",
+    "plan": "plan",
+    "ux": "ux"
+  },
+  "token_secret": "PRAYOG_POLICY_TOKEN",
+  "guarded_paths": [
+    {
+      "path": ".github/",
+      "decider_team": "neela-release"
+    },
+    {
+      "path": ".prayog/",
+      "decider_team": "neela-release"
+    }
+  ],
+  "gates": {
+    "spec": {
+      "decider_team": "neela-arch",
+      "attesters": [],
+      "signs": [
+        "docs/spec/{id}/spec.md",
+        "docs/spec/{id}/manifest.yaml",
+        "docs/spec/{id}/test-cases.md",
+        "{adr_dir}/adr-{nnnn}-{slug}.md"
+      ],
+      "drops": [
+        "docs/grounding/{id}/report.md",
+        "docs/grounding/{id}/questions.md",
+        "docs/grounding/{id}/prd.md",
+        "docs/grounding/{id}/intake.md",
+        "docs/spec/{id}/questions.md",
+        "docs/spec/{id}/review.md"
+      ],
+      "sign": "/sign-gate spec {id}"
+    },
+    "wave": {
+      "decider_team": "neela-arch",
+      "attesters": [],
+      "signs": [
+        "docs/spec/{id}/closeout/W{wave}.md"
+      ],
+      "drops": [],
+      "sign": "/sign-gate wave {id}"
+    },
+    "integrate": {
+      "decider_team": "neela-release",
+      "attesters": [],
+      "signs": [
+        "docs/spec/{id}/closeout/W{wave}.md"
+      ],
+      "drops": [
+        "docs/spec/{id}/test-cases.md",
+        "docs/spec/{id}/spec.md",
+        "docs/spec/{id}/manifest.yaml",
+        "docs/migration/{id}.md",
+        "tests/acceptance/{id}/",
+        "docs/spec/{id}/tasks/{task}.md",
+        "docs/spec/{id}/reviews/{task}.md",
+        "docs/spec/{id}/closeout/W{wave}.md",
+        "docs/spec/{id}/closeout/reviews/W{wave}.md"
+      ],
+      "sign": "/sign-gate integrate {id}",
+      "contains": {
+        "branch": "feature",
+        "applies_to": "integrate",
+        "refuses": "feature-not-contained: {head} does not contain the tip of feature/{id} ({sha}) \u2014 merge feature/{id} into {head}, push, and re-run"
+      }
+    },
+    "release": {
+      "decider_team": "neela-release",
+      "attesters": [],
+      "signs": [],
+      "drops": [],
+      "sign": "/sign-gate release {id}"
+    },
+    "rollout": {
+      "decider_team": "neela-release",
+      "attesters": [],
+      "signs": [],
+      "drops": [],
+      "sign": "/sign-gate rollout {id}"
+    },
+    "closure": {
+      "decider_team": "neela-arch",
+      "attesters": [],
+      "signs": [],
+      "drops": [
+        "docs/prd/{id}.md",
+        "docs/spike/{id}.md",
+        "docs/impact/{id}.md",
+        "docs/solution/{id}.md",
+        "docs/plan/{id}.md",
+        "docs/ux/{id}.md"
+      ],
+      "sign": "/sign-gate closure {id}"
+    },
+    "harness": {
+      "decider_team": "neela-arch",
+      "attesters": [],
+      "signs": [],
+      "drops": [],
+      "sign": "/sign-gate harness {id}"
+    },
+    "contract": {
+      "decider_team": "neela-arch",
+      "attesters": [],
+      "signs": [
+        "contracts/{id}-{contract}/v{version}/contract.md"
+      ],
+      "drops": [
+        "docs/contracts/{id}/{contract}-review.md",
+        "docs/contracts/{id}/{contract}-questions.md"
+      ],
+      "sign": "/sign-gate contract {id}"
+    }
+  },
+  "routes": {
+    "spec": {
+      "from": "work",
+      "into": "integration"
+    },
+    "wave": {
+      "from": "closeout",
+      "into": "feature"
+    },
+    "integrate": {
+      "from": "integrate",
+      "into": "integration"
+    },
+    "release": {
+      "from": "integration",
+      "into": "release"
+    },
+    "rollout": {
+      "from": "integration",
+      "into": "release"
+    },
+    "closure": {
+      "from": "work",
+      "into": "integration"
+    },
+    "harness": {
+      "from": "work",
+      "into": "integration"
+    },
+    "contract": {
+      "from": "contract_lane",
+      "into": "integration"
+    }
+  },
+  "kind_gates": {
+    "initiative": [
+      "outline",
+      "prd",
+      "ux",
+      "solution",
+      "contract",
+      "spec",
+      "plan",
+      "task",
+      "wave",
+      "integrate",
+      "release",
+      "closure"
+    ],
+    "enhancement": [
+      "spec",
+      "task",
+      "wave",
+      "integrate"
+    ],
+    "bug": [
+      "spec",
+      "task",
+      "wave",
+      "integrate"
+    ],
+    "chore": [
+      "task",
+      "wave",
+      "integrate"
+    ],
+    "harness": [
+      "harness"
+    ],
+    "spike": [
+      "spike-record"
+    ],
+    "incident-fix": [
+      "task",
+      "wave",
+      "integrate"
+    ],
+    "rollout": [
+      "rollout"
+    ],
+    "data-migration": [
+      "spec",
+      "task",
+      "wave",
+      "integrate"
+    ],
+    "deprecation": [
+      "spec",
+      "task",
+      "wave",
+      "integrate"
+    ]
+  },
+  "kinds": [
+    "initiative",
+    "harness",
+    "enhancement",
+    "bug",
+    "incident-fix",
+    "chore",
+    "spike",
+    "rollout",
+    "data-migration",
+    "deprecation"
+  ],
+  "kind_flows": {
+    "initiative": {
+      "flow": "feature",
+      "integrate_decider": "release-decider"
+    },
+    "harness": {
+      "flow": "none"
+    },
+    "enhancement": {
+      "flow": "feature",
+      "integrate_decider": "release-decider"
+    },
+    "bug": {
+      "flow": "shortcut-if-single-task",
+      "integrate_decider": "release-decider"
+    },
+    "incident-fix": {
+      "flow": "shortcut",
+      "integrate_decider": "release-decider"
+    },
+    "chore": {
+      "flow": "shortcut-if-single-task",
+      "integrate_decider": "release-decider"
+    },
+    "spike": {
+      "flow": "none"
+    },
+    "rollout": {
+      "flow": "none"
+    },
+    "data-migration": {
+      "flow": "feature",
+      "integrate_decider": "release-decider"
+    },
+    "deprecation": {
+      "flow": "feature",
+      "integrate_decider": "release-decider"
+    }
+  },
+  "item_id": "^[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+$",
+  "item_ids": {
+    "initiative": "INIT-{prog}-{nnn}",
+    "enhancement": "ENH-{prog}-{nnn}",
+    "bug": "BUG-{repo}-{issue}",
+    "chore": "CHR-{repo}-{issue}",
+    "incident-fix": "INC-{repo}-{issue}",
+    "*": "{KIND}-{prog}-{nnn}"
+  },
+  "programme_code": "NEL",
+  "repo_codes": {
+    "neela-meta": "META",
+    "neela-rides": "RID",
+    "neela-drivers": "DRV",
+    "neela-rider-app": "APP",
+    "neela-console": "CON",
+    "neela-common": "COM"
+  },
+  "task_id": "TSK-W{wave}-{nn}",
+  "branches": {
+    "work": "{kind}/{id}",
+    "feature": "feature/{id}",
+    "task": "{kind}/{id}-{task}",
+    "closeout": "{kind}/{id}-W{wave}",
+    "integrate": "{kind}/{id}-integrate",
+    "lane": "{kind}/{id}-{lane}",
+    "contract_lane": "{kind}/{id}-contract-{contract}",
+    "integration": "develop",
+    "release": "main",
+    "match_order": [
+      "integrate",
+      "contract_lane",
+      "feature",
+      "closeout",
+      "task",
+      "lane",
+      "work"
+    ],
+    "lanes": [
+      "solution",
+      "plan",
+      "ux"
+    ],
+    "contract_id": "CTR-\\d{2,}",
+    "accepts": {
+      "integration": [
+        "work",
+        "integrate",
+        "lane",
+        "contract_lane"
+      ],
+      "feature": [
+        "task",
+        "closeout"
+      ],
+      "release": [
+        "integration"
+      ]
+    },
+    "accepts_shortcut": {
+      "integration": [
+        "task"
+      ],
+      "feature": [],
+      "release": []
+    }
+  },
+  "role_checks": {
+    "integration": [
+      "policy-gate",
+      "policy-review",
+      "policy-audit"
+    ],
+    "feature": [
+      "policy-gate",
+      "policy-review"
+    ],
+    "release": [
+      "policy-gate",
+      "policy-audit"
+    ]
+  },
+  "audited": [
+    "integration",
+    "feature"
+  ],
+  "provenance": {
+    "creator": "github-actions[bot]",
+    "workflow": ".github/workflows/policy.yml",
+    "events": [
+      "pull_request_target",
+      "issue_comment",
+      "workflow_run"
+    ]
+  },
+  "repair": "/sign-gate {gate} {id} --repair",
+  "attestation_digest": {
+    "algorithm": "sha256",
+    "encoding": "hex",
+    "file": "content-sha256",
+    "directory": "sorted-path-and-file-digest",
+    "paths-relative-to": "repo-root",
+    "text-encoding": "utf-8",
+    "line": "{path} {file-digest}",
+    "separator": "\n",
+    "trailing-newline": true
+  }
+}
