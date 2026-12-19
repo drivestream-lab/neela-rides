@@ -354,11 +354,11 @@
         "docs/spec/{id}/spec.md",
         "docs/spec/{id}/manifest.yaml",
         "docs/migration/{id}.md",
-        "tests/acceptance/{id}/",
         "docs/spec/{id}/tasks/{task}.md",
         "docs/spec/{id}/reviews/{task}.md",
         "docs/spec/{id}/closeout/W{wave}.md",
-        "docs/spec/{id}/closeout/reviews/W{wave}.md"
+        "docs/spec/{id}/closeout/reviews/W{wave}.md",
+        "docs/spec/{id}/closeout/questions/W{wave}.md"
       ],
       "sign": "/sign-gate integrate {id}",
       "contains": {
@@ -410,7 +410,8 @@
       ],
       "drops": [
         "docs/contracts/{id}/{contract}-review.md",
-        "docs/contracts/{id}/{contract}-questions.md"
+        "docs/contracts/{id}/{contract}-questions.md",
+        "docs/contracts/{id}/{contract}-decisions.md"
       ],
       "sign": "/sign-gate contract {id}"
     }
@@ -560,6 +561,7 @@
     }
   },
   "item_id": "^[A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)+$",
+  "item_id_revision": "-{rrr}",
   "item_ids": {
     "initiative": "INIT-{prog}-{nnn}",
     "enhancement": "ENH-{prog}-{nnn}",
